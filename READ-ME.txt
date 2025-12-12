@@ -1,9 +1,9 @@
   =>  Template Name    : Charitize - Charity Organization Website Template
 
-  =>  Template Link    : https://htmlcodex.com/charity-organization-website-template
+  =>  Template Link    : https://www.technove24.com/charity-organization-website-template
 
-  =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
+  =>  Template License : https://www.technove24.com/license (or read the LICENSE.txt file)
 
-  =>  Template Author  : HTML Codex
+  =>  Template Author  : technove24
 
-  =>  Author Website   : https://htmlcodex.com
+  =>  Author Website   : https://www.technove24.com
